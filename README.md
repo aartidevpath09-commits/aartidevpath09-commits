@@ -1,5 +1,16 @@
 # 💫 About Me:
-I am a 1st year undergraduate student 🎓 with a strong interest in programming and technology.<br>I am currently learning Python 🐍 and developing a solid foundation in problem-solving and logical thinking.<br>I enjoy working on small projects that help me apply concepts in a practical way 💻.<br>I am committed to continuous learning and improving my technical skills 📘.<br>I am keen to explore new technologies and real-world applications 🌐.<br>Motivated, disciplined, and eager to grow as a developer 🚀.
+Hi, I'm Aarti Subhash Jagtap 👋
+
+Aspiring Software Engineer and passionate Python & Full Stack Developer with hands-on experience in building real-world web applications and backend systems. Currently pursuing Information Technology Engineering at Pillai College of Engineering, Panvel.
+
+💻 Skilled in Python, Django, React, .NET, REST APIs, PostgreSQL/MySQL, HTML, CSS, JavaScript, Java, and C Language.
+🚀 Completed multiple internships as a Python Developer and Full Stack Developer, working on backend development, APIs, database management, and enterprise-level applications.
+📚 Built several academic and real-world projects including Task Management Systems, Institutional Management Systems, Student Performance Analysis, and Web Applications.
+🌱 Currently exploring AI/ML, scalable backend systems, and modern full stack development technologies.
+🤝 Open to internships, freelance opportunities, collaborations, and software development projects.
+
+⚡ Passionate about solving real-world problems through technology, continuous learning, and building impactful digital solutions.
+.
 
 
 ## 🌐 Socials:
